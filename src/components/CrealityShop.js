@@ -60,7 +60,7 @@ export class CrealityShop {
         const data = await res.json();
         if (data.ok && Array.isArray(data.products) && data.products.length > 0) {
           this.products = data.products;
-          localStorage.setItem('cached_models_v2', JSON.stringify(this.products));
+          localStorage.setItem('cached_models_v3', JSON.stringify(this.products));
           return;
         }
       }
@@ -70,7 +70,7 @@ export class CrealityShop {
 
     // LocalStorage fallback
     try {
-      const cached = JSON.parse(localStorage.getItem('cached_models_v2') || '[]');
+      const cached = JSON.parse(localStorage.getItem('cached_models_v3') || '[]');
       if (cached.length > 0) {
         this.products = cached;
         return;
@@ -79,7 +79,7 @@ export class CrealityShop {
 
     // Agar kesh bo'sh bo'lsa default Creality modellari
     this.products = this.getDefaultModels();
-    localStorage.setItem('cached_models_v2', JSON.stringify(this.products));
+    localStorage.setItem('cached_models_v3', JSON.stringify(this.products));
   }
 
   getDefaultModels() {
@@ -95,6 +95,7 @@ export class CrealityShop {
         oldPriceUZS: 95000,
         badge: "🔥 Dunyo Bo‘yicha #1 Trend",
         icon: "🐉",
+        image: "models/crystal-dragon.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/popular",
         inStock: true,
         stockStatus: "Ustaxonada tayyor (Toshkent)",
@@ -117,6 +118,7 @@ export class CrealityShop {
         oldPriceUZS: 110000,
         badge: "⚔️ Viral Trend",
         icon: "🗡️",
+        image: "models/katana.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/popular",
         inStock: true,
         stockStatus: "Ustaxonada tayyor",
@@ -139,6 +141,7 @@ export class CrealityShop {
         oldPriceUZS: 180000,
         badge: "🦸 Marvel Original",
         icon: "🤖",
+        image: "models/ironman.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/character",
         inStock: true,
         stockStatus: "Tayyorlanish: 24 soat",
@@ -160,6 +163,7 @@ export class CrealityShop {
         oldPriceUZS: 160000,
         badge: "⚡ Kiber Dizayn",
         icon: "🦾",
+        image: "models/samurai.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/character",
         inStock: true,
         stockStatus: "Tayyorlanish: 24 soat",
@@ -181,6 +185,7 @@ export class CrealityShop {
         oldPriceUZS: 85000,
         badge: "⚙️ Muhandislik",
         icon: "⚙️",
+        image: "models/gearbox.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/tools",
         inStock: true,
         stockStatus: "Ustaxonada tayyor",
@@ -202,6 +207,7 @@ export class CrealityShop {
         oldPriceUZS: 130000,
         badge: "🚁 Dronlar",
         icon: "🛸",
+        image: "models/drone.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/tools",
         inStock: true,
         stockStatus: "Tayyorlanish: 24 soat",
@@ -223,6 +229,7 @@ export class CrealityShop {
         oldPriceUZS: 145000,
         badge: "🌕 Top Sovg‘a",
         icon: "🏮",
+        image: "models/moon-lamp.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/hobby",
         inStock: true,
         stockStatus: "Omborda mavjud",
@@ -244,6 +251,7 @@ export class CrealityShop {
         oldPriceUZS: 90000,
         badge: "🎮 Geymerlar Uchun",
         icon: "🎧",
+        image: "models/stand.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/hobby",
         inStock: true,
         stockStatus: "Omborda mavjud",
@@ -265,6 +273,7 @@ export class CrealityShop {
         oldPriceUZS: 125000,
         badge: "🇺🇿 Toshkent Belgisi",
         icon: "🗼",
+        image: "models/tv-tower.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/architecture",
         inStock: true,
         stockStatus: "Tayyorlanish: 24 soat",
@@ -286,6 +295,7 @@ export class CrealityShop {
         oldPriceUZS: 220000,
         badge: "🏛️ Arxitektor Tanlovi",
         icon: "🏡",
+        image: "models/villa.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/architecture",
         inStock: true,
         stockStatus: "Tayyorlanish: 24-48 soat",
@@ -307,6 +317,7 @@ export class CrealityShop {
         oldPriceUZS: 75000,
         badge: "🌿 Eko Dizayn",
         icon: "🏺",
+        image: "models/vase.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/hobby",
         inStock: true,
         stockStatus: "Omborda mavjud",
@@ -328,6 +339,7 @@ export class CrealityShop {
         oldPriceUZS: 50000,
         badge: "🦖 Klassik Flexi",
         icon: "🦖",
+        image: "models/flexi-rex.jpg",
         crealityUrl: "https://www.crealitycloud.com/ru/model-category/popular",
         inStock: true,
         stockStatus: "Ustaxonada tayyor",
@@ -443,7 +455,12 @@ export class CrealityShop {
 
               <!-- Model Vizual Qutisi -->
               <div class="product-visual-box">
-                <div class="product-icon-frame">${p.icon || '💎'}</div>
+                ${p.image ? `
+                  <img src="${p.image}" alt="${p.name}" class="product-img" loading="lazy" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" />
+                  <div class="product-icon-frame" style="display: none;">${p.icon || '💎'}</div>
+                ` : `
+                  <div class="product-icon-frame">${p.icon || '💎'}</div>
+                `}
                 <div class="product-category-tag">${p.categoryTitle || 'Creality 3D'}</div>
               </div>
 
@@ -470,9 +487,6 @@ export class CrealityShop {
                   <button type="button" class="btn-order-product" data-order-id="${p.id}">
                     🖨️ Chop Etishga Buyurtma
                   </button>
-                  <a href="${p.crealityUrl || 'https://www.crealitycloud.com/ru'}" target="_blank" class="btn-view-creality" title="Creality Cloud original sahifasi">
-                    🌐 Creality Cloud
-                  </a>
                 </div>
 
                 ${this.isAdmin ? `
@@ -596,6 +610,9 @@ export class CrealityShop {
               </div>
 
               <div class="order-summary-box">
+                <div class="order-summary-model-preview" id="order-modal-img-preview" style="display: none; margin-bottom: 0.75rem; text-align: center;">
+                  <img id="summary-prod-img" src="" alt="3D Model" style="max-height: 120px; border-radius: 8px; object-fit: cover; border: 1px solid rgba(255,255,255,0.1);" />
+                </div>
                 <div class="o-sum-row">
                   <span>Tanlangan Model:</span>
                   <strong id="summary-prod-name">-</strong>
@@ -793,7 +810,7 @@ export class CrealityShop {
             inStock: newInStock,
             stockStatus: newStockStatus
           };
-          localStorage.setItem('cached_models_v2', JSON.stringify(this.products));
+          localStorage.setItem('cached_models_v3', JSON.stringify(this.products));
         }
 
         // Serverga saqlash
@@ -853,6 +870,15 @@ export class CrealityShop {
           this.mount.querySelector('#order-modal-prod-price').textContent = `Chop etish narxi: ${this.formatPrice(prod.priceUZS, prod.priceUSD)}`;
           this.mount.querySelector('#summary-prod-name').textContent = prod.name;
           this.mount.querySelector('#summary-prod-price').textContent = this.formatPrice(prod.priceUZS, prod.priceUSD);
+          
+          const imgPreview = this.mount.querySelector('#order-modal-img-preview');
+          const summaryImg = this.mount.querySelector('#summary-prod-img');
+          if (prod.image && summaryImg && imgPreview) {
+            summaryImg.src = prod.image;
+            imgPreview.style.display = 'block';
+          } else if (imgPreview) {
+            imgPreview.style.display = 'none';
+          }
           
           if (orderForm) orderForm.style.display = 'block';
           if (orderSuccess) orderSuccess.style.display = 'none';
