@@ -60,7 +60,7 @@ export class CrealityShop {
         const data = await res.json();
         if (data.ok && Array.isArray(data.products) && data.products.length > 0) {
           this.products = data.products;
-          localStorage.setItem('cached_models_v3', JSON.stringify(this.products));
+          localStorage.setItem('cached_models_v4', JSON.stringify(this.products));
           return;
         }
       }
@@ -70,7 +70,7 @@ export class CrealityShop {
 
     // LocalStorage fallback
     try {
-      const cached = JSON.parse(localStorage.getItem('cached_models_v3') || '[]');
+      const cached = JSON.parse(localStorage.getItem('cached_models_v4') || '[]');
       if (cached.length > 0) {
         this.products = cached;
         return;
@@ -79,278 +79,907 @@ export class CrealityShop {
 
     // Agar kesh bo'sh bo'lsa default Creality modellari
     this.products = this.getDefaultModels();
-    localStorage.setItem('cached_models_v3', JSON.stringify(this.products));
+    localStorage.setItem('cached_models_v4', JSON.stringify(this.products));
   }
 
   getDefaultModels() {
     return [
       {
-        id: "model-crystal-dragon",
-        category: "articulated",
-        categoryTitle: "Bo‘g‘inli & Flexi",
-        name: "Crystal Dragon (Print-in-Place)",
-        subtitle: "Bo‘g‘inli harakatlanuvchi billur ajdaho (Yig‘ish talab etilmaydi)",
-        priceUZS: 75000,
-        priceUSD: 6,
-        oldPriceUZS: 95000,
-        badge: "🔥 Dunyo Bo‘yicha #1 Trend",
-        icon: "🐉",
-        image: "models/crystal-dragon.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/popular",
-        inStock: true,
-        stockStatus: "Ustaxonada tayyor (Toshkent)",
-        specs: [
-          "Texnologiya: Print-in-Place (Stoldan to‘liq harakatlanuvchi chiqadi)",
-          "Vazni: ~110 gramm | O‘lchami: Uzunligi 45 sm",
-          "Tavsiya material: Ipaksimon Silk PLA (Kamalak / Oltin)",
-          "Chop etish vaqti: ~5.5 soat (Bambu Lab / Creality K1)"
-        ],
-        description: "Creality Cloud platformasidagi eng mashhur 3D model. Butun tanasi bo‘g‘inli, qo‘lda o‘ynash uchun mukammal antistress ajdaho."
+            "id": "model-crystal-dragon",
+            "category": "articulated",
+            "categoryTitle": "Bo‘g‘inli & Flexi",
+            "name": "Crystal Dragon (Print-in-Place)",
+            "subtitle": "Bo‘g‘inli harakatlanuvchi billur ajdaho (Yig‘ish talab etilmaydi)",
+            "priceUZS": 75000,
+            "priceUSD": 6,
+            "oldPriceUZS": 95000,
+            "badge": "🔥 Dunyo Bo‘yicha #1 Trend",
+            "icon": "🐉",
+            "image": "models/crystal-dragon.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/popular",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor (Toshkent)",
+            "specs": [
+                  "Texnologiya: Print-in-Place (Yig'ish talab etilmaydi)",
+                  "Vazni: ~110 gramm | Uzunligi: 45 sm",
+                  "Bo'g'inlar soni: 28 ta harakatlanuvchi segment",
+                  "Qatlam aniqligi: 0.16 mm (Silliq yuza)",
+                  "Material: Ipaksimon Silk PLA",
+                  "Chop etish vaqti: ~5.5 soat"
+            ],
+            "description": "Creality Cloud platformasidagi eng mashhur 3D model. Butun tanasi bo‘g‘inli, qo‘lda o‘ynash uchun mukammal antistress ajdaho.",
+            "updatedAt": "2026-11-16T07:40:38.788Z",
+            "dimensions": "45 × 8 × 6 sm",
+            "printTime": "5.5 soat",
+            "difficulty": "O'rta",
+            "materials": [
+                  "Silk PLA (Kamalak)",
+                  "Silk PLA (Oltin)",
+                  "PLA+ (Qora)",
+                  "PETG (Shaffof ko'k)"
+            ],
+            "useCases": [
+                  "Antistress o'yinchoq",
+                  "Ish stoli bezagi",
+                  "Sovg'a"
+            ]
       },
       {
-        id: "model-collapsible-katana",
-        category: "articulated",
-        categoryTitle: "Bo‘g‘inli & Flexi",
-        name: "Teleskopik Yig‘iluvchan Katana Qilichi",
-        subtitle: "Siltaganda 90 sm ga ochiluvchi teleskopik qilich",
-        priceUZS: 85000,
-        priceUSD: 7,
-        oldPriceUZS: 110000,
-        badge: "⚔️ Viral Trend",
-        icon: "🗡️",
-        image: "models/katana.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/popular",
-        inStock: true,
-        stockStatus: "Ustaxonada tayyor",
-        specs: [
-          "Uzunligi: Yig‘ilganda 24 sm, ochilganda 92 sm",
-          "Qavatlar soni: 5 bo‘g‘inli teleskopik pichoq",
-          "Tavsiya material: Qattiq PETG yoki Hyper PLA",
-          "Chop etish vaqti: ~6 soat"
-        ],
-        description: "Bir siltash bilan ochiluvchi zamonaviy samuray qilichi. Bolalar va kattalar uchun eng qiziqarli interaktiv 3D model."
+            "id": "model-collapsible-katana",
+            "category": "articulated",
+            "categoryTitle": "Bo‘g‘inli & Flexi",
+            "name": "Teleskopik Yig‘iluvchan Katana Qilichi",
+            "subtitle": "Siltaganda 90 sm ga ochiluvchi teleskopik qilich",
+            "priceUZS": 85000,
+            "priceUSD": 7,
+            "oldPriceUZS": 110000,
+            "badge": "⚔️ Viral Trend",
+            "icon": "🗡️",
+            "image": "models/katana.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/popular",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "specs": [
+                  "Uzunligi: Yig'ilganda 24 sm, ochilganda 92 sm",
+                  "Qavatlar soni: 5 bo'g'inli teleskopik pichoq",
+                  "Material: Qattiq PETG yoki Hyper PLA",
+                  "Dastasi: Sirpanmaydigan teksturali qoplama",
+                  "Mustahkamlik: 3 devorli (Wall Loops) chop etish",
+                  "Chop etish vaqti: ~6.5 soat"
+            ],
+            "description": "Bir siltash bilan ochiluvchi zamonaviy samuray qilichi. Bolalar va kattalar uchun eng qiziqarli interaktiv 3D model.",
+            "dimensions": "24 sm (yig'ilgan) / 92 sm (ochilgan)",
+            "printTime": "6.5 soat",
+            "difficulty": "O'rta",
+            "materials": [
+                  "PETG (Qora/Qizil)",
+                  "Hyper PLA (Kumush)",
+                  "PLA+ (Oq/Oltin)"
+            ],
+            "useCases": [
+                  "Kospley",
+                  "Kolleksiya",
+                  "Sovg'a"
+            ]
       },
       {
-        id: "model-ironman-bust",
-        category: "characters",
-        categoryTitle: "Figuralar & Anime",
-        name: "Iron Man Mark 85 Kolleksion Büst",
-        subtitle: "Ichki yoritgich (LED) o‘rnatish imkoni bilan",
-        priceUZS: 140000,
-        priceUSD: 11,
-        oldPriceUZS: 180000,
-        badge: "🦸 Marvel Original",
-        icon: "🤖",
-        image: "models/ironman.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/character",
-        inStock: true,
-        stockStatus: "Tayyorlanish: 24 soat",
-        specs: [
-          "Balandligi: 18 sm | Og‘irligi: ~180 gramm",
-          "Detalizatsiya: 0.12 mm Ultra-aniq qatlam",
-          "Ichki ko‘z qismlari shaffof PETG (LED o‘rnatishga mos)"
-        ],
-        description: "Marvel koinotining eng sevimli qahramoni b银sti. Ish stoli, javon va sovg‘a uchun juda nufuzli ko‘rinishga ega."
+            "id": "model-ironman-bust",
+            "category": "characters",
+            "categoryTitle": "Figuralar & Anime",
+            "name": "Iron Man Mark 85 Kolleksion Büst",
+            "subtitle": "Ichki yoritgich (LED) o‘rnatish imkoni bilan",
+            "priceUZS": 140000,
+            "priceUSD": 11,
+            "oldPriceUZS": 180000,
+            "badge": "🦸 Marvel Original",
+            "icon": "🤖",
+            "image": "models/ironman.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/character",
+            "inStock": true,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "specs": [
+                  "Balandligi: 18 sm | Og'irligi: ~180 gramm",
+                  "Detalizatsiya: 0.12 mm Ultra-aniq qatlam",
+                  "Ichki ko'z qismlari shaffof PETG (LED o'rnatishga mos)",
+                  "Bo'yash: Qo'lda akril yoki ikki rangli chop etish",
+                  "Taglik: Maxsus Stark Industries stendi bilan",
+                  "Chop etish vaqti: ~8 soat"
+            ],
+            "description": "Marvel koinotining eng sevimli qahramoni b银sti. Ish stoli, javon va sovg‘a uchun juda nufuzli ko‘rinishga ega.",
+            "dimensions": "18 × 14 × 12 sm",
+            "printTime": "8 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "PLA+ (Qizil/Oltin)",
+                  "PETG (Shaffof ko'zlar)",
+                  "Resin (Yuqori detal)"
+            ],
+            "useCases": [
+                  "Kolleksiya",
+                  "LED tungi chiroq",
+                  "Geymer xonasi bezagi"
+            ]
       },
       {
-        id: "model-cyberpunk-samurai",
-        category: "characters",
-        categoryTitle: "Figuralar & Anime",
-        name: "Kiberpank Mecha Samuray Haykali",
-        subtitle: "Futuristik qurollangan robot-jangchi haykalchasi",
-        priceUZS: 125000,
-        priceUSD: 10,
-        oldPriceUZS: 160000,
-        badge: "⚡ Kiber Dizayn",
-        icon: "🦾",
-        image: "models/samurai.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/character",
-        inStock: true,
-        stockStatus: "Tayyorlanish: 24 soat",
-        specs: [
-          "Balandligi: 16 sm | Vazni: ~140 gramm",
-          "Modulli yig‘ish: Qilich va orqa qanotlar ajraladi",
-          "Material: Mat qora PLA Pro + Neonn ranglar"
-        ],
-        description: "Kiberpank uslubidagi robot-samuray. Kompyuter stoli va geymerlar xonasi uchun ajoyib aksessuar."
+            "id": "model-cyberpunk-samurai",
+            "category": "characters",
+            "categoryTitle": "Figuralar & Anime",
+            "name": "Kiberpank Mecha Samuray Figuralari",
+            "subtitle": "Futuristik qurollangan robot-jangchi haykali",
+            "priceUZS": 125000,
+            "priceUSD": 10,
+            "oldPriceUZS": 160000,
+            "badge": "⚡ Kiber Dizayn",
+            "icon": "🦾",
+            "image": "models/samurai.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/character",
+            "inStock": true,
+            "stockStatus": "Tayyorlanish: 24 soat",
+            "specs": [
+                  "Balandligi: 16 sm | Vazni: ~140 gramm",
+                  "Modulli yig'ish: Qilich va orqa qanotlar ajraladi",
+                  "Material: Mat qora PLA Pro + Neon ranglar",
+                  "Detalizatsiya: 0.12 mm yuqori aniqlik",
+                  "Taglik: Kiberpank uslubidagi maxsus platforma",
+                  "Chop etish vaqti: ~7 soat"
+            ],
+            "description": "Kiberpank uslubidagi robot-samuray. Kompyuter stoli va geymerlar xonasi uchun ajoyib aksessuar.",
+            "dimensions": "16 × 10 × 9 sm",
+            "printTime": "7 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "PLA+ (Mat qora)",
+                  "Neon PLA (Pushti/Ko'k)",
+                  "PETG"
+            ],
+            "useCases": [
+                  "Geymer stoli bezagi",
+                  "Kolleksiya",
+                  "Sovg'a"
+            ]
       },
       {
-        id: "model-planetary-gearbox",
-        category: "mechanical",
-        categoryTitle: "Muhandislik & Avto",
-        name: "Planetar Reduktor & Tishli Uzatma",
-        subtitle: "Aylanuvchi sun'iy yo‘ldosh shesternalar mexanizmi",
-        priceUZS: 65000,
-        priceUSD: 5,
-        oldPriceUZS: 85000,
-        badge: "⚙️ Muhandislik",
-        icon: "⚙️",
-        image: "models/gearbox.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/tools",
-        inStock: true,
-        stockStatus: "Ustaxonada tayyor",
-        specs: [
-          "Reduksiya koeffitsienti: 4:1 nisbat",
-          "Mexanik podshipniklar va shesternalar 100% 3D bosilgan",
-          "Tavsiya material: Ishqalanishga chidamli PETG / ABS"
-        ],
-        description: "Avtomobil va stanoklardagi tishli uzatmalar qanday ishlashini amalda ko‘rsatuvchi ajoyib mexanik model."
+            "id": "model-planetary-gearbox",
+            "category": "mechanical",
+            "categoryTitle": "Muhandislik & Avto",
+            "name": "Planetar Reduktor & Tishli G‘ildirak Mexanizmi",
+            "subtitle": "Aylanuvchi sun'iy yo‘ldosh shesternalar tizimi (Ta'lim & Stress)",
+            "priceUZS": 65000,
+            "priceUSD": 5,
+            "oldPriceUZS": 85000,
+            "badge": "⚙️ Muhandislik",
+            "icon": "⚙️",
+            "image": "models/gearbox.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/tools",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "specs": [
+                  "Uzatish nisbati: 1:5 (Yuqori moment)",
+                  "Tishli g'ildiraklar: Vintsimon (Helical) tishlar",
+                  "Material: Ishqalanishga chidamli PETG/ABS",
+                  "Aniqlik: 0.15 mm (Silliq aylanish)",
+                  "Yig'ish: Podshipniksiz, to'g'ridan-to'g'ri ishlaydi",
+                  "Chop etish vaqti: ~4.5 soat"
+            ],
+            "description": "Avtomobil va stanoklardagi tishli uzatmalar qanday ishlashini amalda ko‘rsatuvchi ajoyib mexanik model.",
+            "dimensions": "12 × 12 × 6 sm",
+            "printTime": "4.5 soat",
+            "difficulty": "O'rta",
+            "materials": [
+                  "PETG (Mustahkam)",
+                  "ABS (Issiqqa chidamli)",
+                  "PLA+"
+            ],
+            "useCases": [
+                  "Ta'lim va STEM",
+                  "Mexanika namoyishi",
+                  "Stol o'yinchog'i"
+            ]
       },
       {
-        id: "model-fpv-drone-frame",
-        category: "mechanical",
-        categoryTitle: "Muhandislik & Avto",
-        name: "5 Dyuymli FPV Dron Romi & Korpus",
-        subtitle: "Yengil va zarbaga o‘ta chidamli aerodinamik karkas",
-        priceUZS: 95000,
-        priceUSD: 7.5,
-        oldPriceUZS: 130000,
-        badge: "🚁 Dronlar",
-        icon: "🛸",
-        image: "models/drone.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/tools",
-        inStock: true,
-        stockStatus: "Tayyorlanish: 24 soat",
-        specs: [
-          "Og‘irligi: atigi 68 gramm (Ultra-yengil)",
-          "Motor o‘rnatish: 16×16 mm va 19×19 mm standartlar",
-          "Tavsiya material: PETG-Carbon yoki qattiq Karbon tola"
-        ],
-        description: "Dron ixlosmandlari uchun zarbaga bardoshli maxsus konstruksiya. Yiqilganda sinmaydigan elastik komponentlar bilan."
+            "id": "model-fpv-drone-frame",
+            "category": "mechanical",
+            "categoryTitle": "Muhandislik & Avto",
+            "name": "5 Dyuymli FPV Dron Romi & Motor Himoyasi",
+            "subtitle": "Yengil va zarbaga o‘ta chidamli aerodinamik karkas",
+            "priceUZS": 95000,
+            "priceUSD": 7.5,
+            "oldPriceUZS": 130000,
+            "badge": "🚁 Dronlar",
+            "icon": "🛸",
+            "image": "models/drone.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/tools",
+            "inStock": true,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "specs": [
+                  "O'lcham: 5 dyuymli (220 mm) parraklar uchun",
+                  "Material: Karbon tolali Neylon (PA-CF) / PETG-CF",
+                  "Vazni: ~85 gramm (Yengil va zarbaga chidamli)",
+                  "To'ldirish (Infill): 60-80% Giroid struktura",
+                  "Moslik: Standart 30.5×30.5 mm FC/ESC steklar",
+                  "Chop etish vaqti: ~5 soat"
+            ],
+            "description": "Dron ixlosmandlari uchun zarbaga bardoshli maxsus konstruksiya. Yiqilganda sinmaydigan elastik komponentlar bilan.",
+            "dimensions": "22 × 22 × 4 sm",
+            "printTime": "5 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "PA-CF (Karbonli Neylon)",
+                  "PETG-CF",
+                  "TPU (Himoya qismlari)"
+            ],
+            "useCases": [
+                  "FPV Dron yig'ish",
+                  "Sport uchishlari",
+                  "Ta'mirlash"
+            ]
       },
       {
-        id: "model-voronoi-moon-lamp",
-        category: "decor",
-        categoryTitle: "Uy Bezagi & Lampalar",
-        name: "Oy Shaklidagi Tungi Lampa (3D Moon Lamp)",
-        subtitle: "Oy kraterlari aniq relyefi va yog‘och taglik stendi bilan",
-        priceUZS: 110000,
-        priceUSD: 9,
-        oldPriceUZS: 145000,
-        badge: "🌕 Top Sovg‘a",
-        icon: "🏮",
-        image: "models/moon-lamp.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/hobby",
-        inStock: true,
-        stockStatus: "Omborda mavjud",
-        specs: [
-          "Diametri: 15 sm | Vazni: ~130 gramm",
-          "NASA sun'iy yo‘ldosh topografik xaritasi asosida chizilgan",
-          "Ichiga LED lampochka yoki telefon chirog‘i tushadi"
-        ],
-        description: "Kechasi xonada yoqilganda xuddi haqiqiy to‘lin oydek mayin nur sochadi. Yaqinlar uchun eng nafis sovg‘a."
+            "id": "model-voronoi-moon-lamp",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "Oy Shaklidagi Tungi Lampa (3D Moon Lamp)",
+            "subtitle": "Oy kraterlari aniq relyefi va yog‘och taglik stendi bilan",
+            "priceUZS": 110000,
+            "priceUSD": 9,
+            "oldPriceUZS": 145000,
+            "badge": "🌕 Top Sovg‘a",
+            "icon": "🏮",
+            "image": "models/moon-lamp.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/hobby",
+            "inStock": true,
+            "stockStatus": "Omborda mavjud",
+            "specs": [
+                  "Diametri: 15 sm | Og'irligi: ~160 gramm",
+                  "Yorug'lik: E14 yoki USB LED chiroqqa mos",
+                  "Struktura: Voronoi to'rsimon dizayn",
+                  "Taglik: Yog'och effektli yoki qora stend",
+                  "Xavfsizlik: Qizib ketmaydigan LED uchun mos",
+                  "Chop etish vaqti: ~9 soat"
+            ],
+            "description": "Kechasi xonada yoqilganda xuddi haqiqiy to‘lin oydek mayin nur sochadi. Yaqinlar uchun eng nafis sovg‘a.",
+            "dimensions": "15 × 15 × 15 sm",
+            "printTime": "9 soat",
+            "difficulty": "O'rta",
+            "materials": [
+                  "PLA (Oq mat)",
+                  "Silk PLA (Issiq oq)",
+                  "PETG"
+            ],
+            "useCases": [
+                  "Yotoqxona chirog'i",
+                  "Romantik sovg'a",
+                  "Interyer bezagi"
+            ]
       },
       {
-        id: "model-controller-stand",
-        category: "decor",
-        categoryTitle: "Uy Bezagi & Lampalar",
-        name: "PlayStation / Xbox Geympad va Naushnik Stendi",
-        subtitle: "Kibersport va stolda tartib o‘rnatuvchi universal taglik",
-        priceUZS: 70000,
-        priceUSD: 5.5,
-        oldPriceUZS: 90000,
-        badge: "🎮 Geymerlar Uchun",
-        icon: "🎧",
-        image: "models/stand.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/hobby",
-        inStock: true,
-        stockStatus: "Omborda mavjud",
-        specs: [
-          "Sig‘imi: 2 ta joystik (PS5 / Xbox) + 1 ta katta naushnik",
-          "Pastki qismida og‘irlik markazi va sirpanmas taglik",
-          "Material: Qattiq PETG Pro"
-        ],
-        description: "Geympad va naushniklaringiz stol ustida sochilib yotmaydi. Tartibli va zamonaviy ko‘rinish bag‘ishlaydi."
+            "id": "model-controller-stand",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "PlayStation / Xbox Geympad va Naushnik Stendi",
+            "subtitle": "Kibersport va stolda tartib o‘rnatuvchi universal taglik",
+            "priceUZS": 70000,
+            "priceUSD": 5.5,
+            "oldPriceUZS": 90000,
+            "badge": "🎮 Geymerlar Uchun",
+            "icon": "🎧",
+            "image": "models/stand.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/hobby",
+            "inStock": true,
+            "stockStatus": "Omborda mavjud",
+            "specs": [
+                  "Moslik: PS5, PS4, Xbox Series X/S va quloqchinlar",
+                  "Material: Qattiq PLA+ (40% to'ldirish)",
+                  "Kabel yo'li: Orqa tomonda zaryadlash teshigi",
+                  "Barqarorlik: Og'irlashtirilgan keng taglik",
+                  "Qatlam: 0.20 mm mustahkam qatlam",
+                  "Chop etish vaqti: ~4 soat"
+            ],
+            "description": "Geympad va naushniklaringiz stol ustida sochilib yotmaydi. Tartibli va zamonaviy ko‘rinish bag‘ishlaydi.",
+            "dimensions": "14 × 11 × 18 sm",
+            "printTime": "4 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "PLA+ (Qora/Oq)",
+                  "PETG (Kuchaytirilgan)",
+                  "Silk PLA"
+            ],
+            "useCases": [
+                  "PS5 / Xbox geympad",
+                  "Quloqchin ushlagich",
+                  "Geymer stoli"
+            ]
       },
       {
-        id: "model-tashkent-tv-tower",
-        category: "architecture",
-        categoryTitle: "Arxitektura Maketlari",
-        name: "Toshkent Teleminorasi Arxitektura Maketi",
-        subtitle: "375 metrli mashhur teleminoraning 1:1000 masshtabdagi nusxasi",
-        priceUZS: 95000,
-        priceUSD: 7.5,
-        oldPriceUZS: 125000,
-        badge: "🇺🇿 Toshkent Belgisi",
-        icon: "🗼",
-        image: "models/tv-tower.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/architecture",
-        inStock: true,
-        stockStatus: "Tayyorlanish: 24 soat",
-        specs: [
-          "Balandligi: 37.5 sm | Masshtab: 1:1000",
-          "Metallik kumush va qizil/oq panjara poydevor",
-          "To‘rli konstruksiya to‘liq nozik qatlamda chiqarilgan"
-        ],
-        description: "Markaziy Osiyodagi eng baland inshootlardan birining aniq arxitekturaviy nusxasi. Poytaxtimiz ramzi."
+            "id": "model-tashkent-tv-tower",
+            "category": "architecture",
+            "categoryTitle": "Arxitektura Maketlari",
+            "name": "Toshkent Teleminorasi Arxitektura Maketi",
+            "subtitle": "375 metrli mashhur teleminoraning 1:1000 masshtabdagi nusxasi",
+            "priceUZS": 95000,
+            "priceUSD": 7.5,
+            "oldPriceUZS": 125000,
+            "badge": "🇺🇿 Toshkent Belgisi",
+            "icon": "🗼",
+            "image": "models/tv-tower.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/architecture",
+            "inStock": true,
+            "stockStatus": "Tayyorlanish: 24 soat",
+            "specs": [
+                  "Balandligi: 32 sm | Taglik: 10×10 sm",
+                  "Aniqlik: 0.12 mm (Barcha balkon va antennalar aniq)",
+                  "Material: Kumushrang Silk PLA",
+                  "Yig'ish: 2 qismli mustahkam birikma",
+                  "Baza: 'Tashkent' yozuvli maxsus taglik",
+                  "Chop etish vaqti: ~6 soat"
+            ],
+            "description": "Markaziy Osiyodagi eng baland inshootlardan birining aniq arxitekturaviy nusxasi. Poytaxtimiz ramzi.",
+            "dimensions": "10 × 10 × 32 sm",
+            "printTime": "6 soat",
+            "difficulty": "O'rta",
+            "materials": [
+                  "Silk PLA (Kumush/Oq)",
+                  "PLA+ (Oltin)",
+                  "Resin"
+            ],
+            "useCases": [
+                  "Milliy suvenir",
+                  "Ofis bezagi",
+                  "Mehmonlarga sovg'a"
+            ]
       },
       {
-        id: "model-modern-villa-cad",
-        category: "architecture",
-        categoryTitle: "Arxitektura Maketlari",
-        name: "Zamonaviy Hay-Tek Villa Maketi (Ichki reja bilan)",
-        subtitle: "Qavatma-qavat ochiluvchi 3D xonadon interyeri va hovli",
-        priceUZS: 160000,
-        priceUSD: 13,
-        oldPriceUZS: 220000,
-        badge: "🏛️ Arxitektor Tanlovi",
-        icon: "🏡",
-        image: "models/villa.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/architecture",
-        inStock: true,
-        stockStatus: "Tayyorlanish: 24-48 soat",
-        specs: [
-          "O‘lchamlari: 22 × 18 sm poydevor, 2 qavatli",
-          "Tomi va 2-qavati ochilib, ichki mebellar ko‘rinadi",
-          "Material: Oq mat arxitektura plastmassasi"
-        ],
-        description: "Qurilish kompaniyalari, me'morlar va dizaynerlar uchun loyihani mijozga real ko‘rsatish vositasi."
+            "id": "model-modern-villa-cad",
+            "category": "architecture",
+            "categoryTitle": "Arxitektura Maketlari",
+            "name": "Zamonaviy Hay-Tek Villa Maketi (Ichki reja bilan)",
+            "subtitle": "Qavatma-qavat ochiluvchi 3D xonadon interyeri va hovli",
+            "priceUZS": 160000,
+            "priceUSD": 13,
+            "oldPriceUZS": 220000,
+            "badge": "🏛️ Arxitektor Tanlovi",
+            "icon": "🏡",
+            "image": "models/villa.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/architecture",
+            "inStock": true,
+            "stockStatus": "Buyurtmaga (24-48 soat)",
+            "specs": [
+                  "Masshtab: 1:50 yoki 1:100 (Buyurtmaga qarab)",
+                  "Material: Mat oq me'moriy PLA+",
+                  "Detallar: Oynalar, basseyn, hovli va daraxtlar",
+                  "Aniqlik: 0.16 mm toza devorlar",
+                  "Fayl: Mijozning CAD/Revit/SketchUp chizmasidan",
+                  "Chop etish vaqti: ~12 soat"
+            ],
+            "description": "Qurilish kompaniyalari, me'morlar va dizaynerlar uchun loyihani mijozga real ko‘rsatish vositasi.",
+            "dimensions": "25 × 20 × 12 sm",
+            "printTime": "12 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "PLA+ (Oq me'moriy)",
+                  "PLA (Kulrang/Yog'och)",
+                  "PETG"
+            ],
+            "useCases": [
+                  "Arxitektura taqdimoti",
+                  "Qurilish loyihasi",
+                  "Interyer maketi"
+            ]
       },
       {
-        id: "model-spiral-voronoi-vase",
-        category: "decor",
-        categoryTitle: "Uy Bezagi & Lampalar",
-        name: "Spiral Voronoi Geometrik Gultuvak & Vaza",
-        subtitle: "Parametrik dizayndagi zamonaviy guldon",
-        priceUZS: 55000,
-        priceUSD: 4.5,
-        oldPriceUZS: 75000,
-        badge: "🌿 Eko Dizayn",
-        icon: "🏺",
-        image: "models/vase.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/hobby",
-        inStock: true,
-        stockStatus: "Omborda mavjud",
-        specs: [
-          "Balandligi: 18 sm | Diametri: 11 sm",
-          "Vaza rejimida (Vase Mode) bir tekis uzluksiz chiziqda bosiladi",
-          "Ranglar: Zumrad yashil, Qora mat, Oltin rang"
-        ],
-        description: "Matematik Voronoi algoritmlari bilan yaratilgan nafis gultuvak. Xonaga zamonaviy interyer bag‘ishlaydi."
+            "id": "model-spiral-voronoi-vase",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "Spiral Voronoi Geometrik Gultuvak & Vaza",
+            "subtitle": "Parametrik dizayndagi zamonaviy guldon",
+            "priceUZS": 55000,
+            "priceUSD": 4.5,
+            "oldPriceUZS": 75000,
+            "badge": "🌿 Eko Dizayn",
+            "icon": "🏺",
+            "image": "models/vase.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/hobby",
+            "inStock": true,
+            "stockStatus": "Omborda mavjud",
+            "specs": [
+                  "Balandligi: 22 sm | Diametri: 12 sm",
+                  "Material: Suvga chidamli PETG yoki Silk PLA",
+                  "Dizayn: Spiral burama va Voronoi teshiklari",
+                  "Qatlam: 0.20 mm silliq spiral rejim",
+                  "Vazni: ~130 gramm",
+                  "Chop etish vaqti: ~5 soat"
+            ],
+            "description": "Matematik Voronoi algoritmlari bilan yaratilgan nafis gultuvak. Har qanday xonaga zamonaviy interyer bag‘ishlaydi.",
+            "dimensions": "12 × 12 × 22 sm",
+            "printTime": "5 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "Silk PLA (Oltin/Zumrad)",
+                  "PETG (Suv o'tkazmaydigan)",
+                  "Marble PLA"
+            ],
+            "useCases": [
+                  "Guldon",
+                  "Zamonaviy uy bezagi",
+                  "Sovg'a"
+            ]
       },
       {
-        id: "model-flexi-rex",
-        category: "articulated",
-        categoryTitle: "Bo‘g‘inli & Flexi",
-        name: "Flexi-Rex (Harakatlanuvchi Tiranozavr)",
-        subtitle: "Butun tanasi erkin tebranuvchi mashhur dinozavr",
-        priceUZS: 35000,
-        priceUSD: 3,
-        oldPriceUZS: 50000,
-        badge: "🦖 Klassik Flexi",
-        icon: "🦖",
-        image: "models/flexi-rex.jpg",
-        crealityUrl: "https://www.crealitycloud.com/ru/model-category/popular",
-        inStock: true,
-        stockStatus: "Ustaxonada tayyor",
-        specs: [
-          "Uzunligi: 14 sm | Qalinligi: 15 mm",
-          "Bosish vaqti: atigi 1.5 soat",
-          "Qo‘lda yumshoq tebranadi, tik tura oladi"
-        ],
-        description: "3D bosma olamining eng qadimiy va eng mashhur ramzi. Stolda turishi va o‘ynash uchun ajoyib qulaylik."
+            "id": "model-flexi-rex",
+            "category": "articulated",
+            "categoryTitle": "Bo‘g‘inli & Flexi",
+            "name": "Flexi-Rex (Harakatlanuvchi Tiranozavr)",
+            "subtitle": "Butun tanasi erkin tebranuvchi mashhur dinozavr",
+            "priceUZS": 35000,
+            "priceUSD": 3,
+            "oldPriceUZS": 50000,
+            "badge": "🦖 Klassik Flexi",
+            "icon": "🦖",
+            "image": "models/flexi-rex.jpg",
+            "crealityUrl": "https://www.crealitycloud.com/ru/model-category/popular",
+            "inStock": true,
+            "stockStatus": "Ustaxonada ko‘p miqdorda tayyor",
+            "specs": [
+                  "Uzunligi: 18 sm | Vazni: ~55 gramm",
+                  "Texnologiya: Print-in-Place (Bir marta chop etiladi)",
+                  "Xavfsizlik: O'tkir qirralarsiz, ekologik toza PLA",
+                  "Mustahkamlik: Bolalar o'ynashi uchun chidamli",
+                  "Harakat: Bo'yni, tanasi va dumi egiladi",
+                  "Chop etish vaqti: ~2.5 soat"
+            ],
+            "description": "3D bosma olamining eng qadimiy va eng mashhur ramzi. Stolda turishi va o‘ynash uchun ajoyib qulaylik.",
+            "dimensions": "18 × 6 × 9 sm",
+            "printTime": "2.5 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "PLA+ (Yashil/To'q sariq)",
+                  "Silk PLA (Ikki rangli)",
+                  "PETG"
+            ],
+            "useCases": [
+                  "Bolalar o'yinchog'i",
+                  "Kalit ilgich (kichik)",
+                  "Antistress"
+            ]
+      },
+      {
+            "id": "model-gojo-satoru",
+            "category": "characters",
+            "categoryTitle": "Figuralar & Anime",
+            "name": "Gojo Satoru (Jujutsu Kaisen) Byust",
+            "subtitle": "Anime muxlislari uchun yuqori detallashgan kolleksiya haykali",
+            "priceUZS": 135000,
+            "priceUSD": 11,
+            "oldPriceUZS": 170000,
+            "badge": "⚡ Anime Hit",
+            "icon": "🤞",
+            "image": "models/gojo-satoru.jpg",
+            "inStock": false,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "dimensions": "19 × 12 × 11 sm",
+            "printTime": "7.5 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "PLA+ (Oq/Qora)",
+                  "Resin (Ultra detal)",
+                  "Silk PLA"
+            ],
+            "useCases": [
+                  "Anime kolleksiyasi",
+                  "Xona bezagi",
+                  "Sovg'a"
+            ],
+            "specs": [
+                  "Balandligi: 19 sm | Vazni: ~190 gramm",
+                  "Detalizatsiya: 0.12 mm yuz va soch teksturalari",
+                  "Material: Yuqori sifatli PLA+ yoki Fotopolimer",
+                  "Taglik: Maxsus 'Domain Expansion' stendi",
+                  "Holati: Silliqlangan va gruntlangan",
+                  "Chop etish vaqti: ~7.5 soat"
+            ],
+            "description": "Jujutsu Kaisen animesining eng mashhur qahramoni Gojo Satoruning 3D byusti. Soch tolalari va kiyim burmalari 0.12 mm aniqlikda chop etiladi."
+      },
+      {
+            "id": "model-batman-bust",
+            "category": "characters",
+            "categoryTitle": "Figuralar & Anime",
+            "name": "Batman Dark Knight Byust",
+            "subtitle": "Gotem qahramonining mat qora kolleksiya haykali",
+            "priceUZS": 145000,
+            "priceUSD": 11,
+            "oldPriceUZS": 185000,
+            "badge": "🦇 DC Kolleksiya",
+            "icon": "🦇",
+            "image": "models/batman-bust.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "20 × 15 × 12 sm",
+            "printTime": "8.5 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "Mat Qora PLA+",
+                  "PETG (Grafit)",
+                  "Resin"
+            ],
+            "useCases": [
+                  "Ofis stoli bezagi",
+                  "DC muxlislari uchun",
+                  "Sovg'a"
+            ],
+            "specs": [
+                  "Balandligi: 20 sm | Vazni: ~210 gramm",
+                  "Material: Mat qora PLA+ (Qatlamlar deyarli ko'rinmaydi)",
+                  "Aniqlik: 0.12 mm yuqori detallashgan",
+                  "Taglik: Ko'rshapalak logotipli baza",
+                  "To'ldirish: 20% mustahkam struktura",
+                  "Chop etish vaqti: ~8.5 soat"
+            ],
+            "description": "Kristofer Nolanning 'Dark Knight' uslubidagi Batman byusti. Mat qora plastikda chop etilganda xuddi quyma haykaldek ko'rinadi."
+      },
+      {
+            "id": "model-mandalorian-helmet",
+            "category": "characters",
+            "categoryTitle": "Figuralar & Anime",
+            "name": "Mandalorian Dubulg'asi (Mini / 1:1)",
+            "subtitle": "Star Wars Beskar po'lati effektli kolleksiya dubulg'asi",
+            "priceUZS": 160000,
+            "priceUSD": 13,
+            "oldPriceUZS": 200000,
+            "badge": "🚀 Star Wars",
+            "icon": "🪖",
+            "image": "models/mandalorian-helmet.jpg",
+            "inStock": false,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "dimensions": "16 × 14 × 15 sm (Stol varianti)",
+            "printTime": "9 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "Silk PLA (Kumush Beskar)",
+                  "PETG",
+                  "PLA+"
+            ],
+            "useCases": [
+                  "Kolleksiya",
+                  "Kospley (1:1 buyurtma)",
+                  "Sovg'a"
+            ],
+            "specs": [
+                  "O'lcham: 16 sm (Stol stendi bilan)",
+                  "Material: Kumushrang metall effektli Silk PLA",
+                  "Vizor: Qora yaltiroq akril yoki qora PETG",
+                  "Aniqlik: 0.16 mm silliq yuza",
+                  "Izoh: 1:1 kiyiladigan o'lchamda ham buyurtma berish mumkin",
+                  "Chop etish vaqti: ~9 soat"
+            ],
+            "description": "Mashhur Mandalorian serialidagi Beskar dubulg'asi. Metallik kumush Silk PLA da chop etilgani uchun haqiqiy po'latdek jilvalanadi."
+      },
+      {
+            "id": "model-phone-stand",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "Burchagi Sozlanadigan Telefon Ushlagich",
+            "subtitle": "45° va 90° burchakli buklanadigan cho'ntak stendi",
+            "priceUZS": 35000,
+            "priceUSD": 3,
+            "oldPriceUZS": 50000,
+            "badge": "📱 Kundalik Qulaylik",
+            "icon": "📱",
+            "image": "models/phone-stand.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "10 × 7 × 1.5 sm (yig'ilgan)",
+            "printTime": "1.5 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "PLA+ (Qora/Oq/Ko'k)",
+                  "PETG (Mustahkam)"
+            ],
+            "useCases": [
+                  "Video qo'ng'iroqlar",
+                  "Kino ko'rish",
+                  "Ofis stoli"
+            ],
+            "specs": [
+                  "Moslik: Barcha iPhone, Samsung va planshetlar",
+                  "Mexanizm: 6 bosqichli burchak sozlagich",
+                  "Material: Qattiq PETG (Og'ir telefonlarni ham ko'taradi)",
+                  "Zaryadlash: Kabel o'tkazish uchun maxsus tirqish",
+                  "Vazni: ~45 gramm (Cho'ntakka sig'adi)",
+                  "Chop etish vaqti: ~1.5 soat"
+            ],
+            "description": "Ish stolida yoki safarda telefonni qulay joylashtirish uchun yig'iladigan mustahkam 3D stend."
+      },
+      {
+            "id": "model-mini-chess",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "Modernist Shaxmat To'plami (32 dona)",
+            "subtitle": "Minimalistik geometrik uslubdagi to'liq shaxmat figuralari",
+            "priceUZS": 115000,
+            "priceUSD": 9,
+            "oldPriceUZS": 150000,
+            "badge": "♟️ Intellektual Sovg'a",
+            "icon": "♟️",
+            "image": "models/mini-chess.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "Shoh balandligi: 7.5 sm",
+            "printTime": "7 soat",
+            "difficulty": "O'rta",
+            "materials": [
+                  "Marble PLA (Marmar) + Qora PLA+",
+                  "Silk Oltin + Kumush"
+            ],
+            "useCases": [
+                  "Shaxmat o'ynash",
+                  "Mehmonxona bezagi",
+                  "VIP Sovg'a"
+            ],
+            "specs": [
+                  "To'plam: 16 ta oq/marmar + 16 ta qora/oltin figura",
+                  "Shoh balandligi: 7.5 sm",
+                  "Material: Marmar effektli PLA va Mat qora PLA+",
+                  "Taglik: Og'irlashtirilgan barqaror baza",
+                  "Dizayn: Zamonaviy Bauhaus geometriyasi",
+                  "Chop etish vaqti: ~7 soat"
+            ],
+            "description": "Klassik shaxmatning zamonaviy geometrik talqini. Marmar va mat qora ranglar uyg'unligi har qanday interyerga ko'rk beradi."
+      },
+      {
+            "id": "model-hex-planter",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "Olti Burchakli Modulli Gultuvak",
+            "subtitle": "Kaktus va sukkulentlar uchun suv to'plovchi taglikli tuvak",
+            "priceUZS": 45000,
+            "priceUSD": 4,
+            "oldPriceUZS": 60000,
+            "badge": "🌵 Eko Dekor",
+            "icon": "🪴",
+            "image": "models/hex-planter.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "11 × 11 × 9 sm",
+            "printTime": "3.5 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "Marble PLA",
+                  "Wood PLA (Yog'och)",
+                  "PETG (Suvga chidamli)"
+            ],
+            "useCases": [
+                  "Kaktus va sukkulentlar",
+                  "Ofis stoli",
+                  "Oshxona bezagi"
+            ],
+            "specs": [
+                  "O'lcham: 11 × 11 × 9 sm",
+                  "Drenaj: Ortiqcha suv oqib chiqadigan teshik va taglik",
+                  "Material: Suvga chidamli PETG yoki Marmar PLA",
+                  "Modulli: Bir nechta tuvakni yonma-yon ulash mumkin",
+                  "Vazni: ~95 gramm",
+                  "Chop etish vaqti: ~3.5 soat"
+            ],
+            "description": "Sukkulent va kaktuslar uchun maxsus drenaj tizimiga ega zamonaviy olti burchakli gultuvak."
+      },
+      {
+            "id": "model-cable-organizer",
+            "category": "mechanical",
+            "categoryTitle": "Muhandislik & Avto",
+            "name": "Stol Osti Kabel va USB Tartiblagich",
+            "subtitle": "Simlarni chigallashishdan saqlovchi magnitli va qisqichli tizim",
+            "priceUZS": 40000,
+            "priceUSD": 3,
+            "oldPriceUZS": 55000,
+            "badge": "🔌 Ish Stoli Tartibi",
+            "icon": "🔌",
+            "image": "models/cable-organizer.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "15 × 4 × 3 sm (5 ta kanal)",
+            "printTime": "2 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "PETG (Mustahkam)",
+                  "PLA+ (Qora/Kulrang)"
+            ],
+            "useCases": [
+                  "Kompyuter stoli",
+                  "Zaryadlash stansiyasi",
+                  "Avtomobil"
+            ],
+            "specs": [
+                  "Kanallar soni: 5 ta (USB-C, Lightning, HDMI mos)",
+                  "O'rnatish: Ikki tomonlama skotch yoki vint bilan",
+                  "Material: Elastik va mustahkam PETG",
+                  "Qo'shimcha: 4 ta SD karta va fleshka uyasi",
+                  "Vazni: ~60 gramm",
+                  "Chop etish vaqti: ~2 soat"
+            ],
+            "description": "Ish stolingizdagi barcha zaryadlovchi va kompyuter simlarini tartibga soluvchi amaliy 3D organayzer."
+      },
+      {
+            "id": "model-mini-turbine",
+            "category": "mechanical",
+            "categoryTitle": "Muhandislik & Avto",
+            "name": "Reaktiv Dvigatel (Jet Turbine) Maketi",
+            "subtitle": "Aylanuvchi parrakli aviatsiya dvigatelining o'quv modeli",
+            "priceUZS": 130000,
+            "priceUSD": 10,
+            "oldPriceUZS": 165000,
+            "badge": "✈️ Aviatsiya Muhandisligi",
+            "icon": "⚙️",
+            "image": "models/mini-turbine.jpg",
+            "inStock": false,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "dimensions": "20 × 13 × 14 sm",
+            "printTime": "10 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "Silk PLA (Kumush/Qora)",
+                  "PETG (Qizil/Ko'k)"
+            ],
+            "useCases": [
+                  "Muhandislik talabalari",
+                  "Ofis suveniri",
+                  "Mexanika"
+            ],
+            "specs": [
+                  "Uzunligi: 20 sm | Qismlar soni: 18 ta",
+                  "Funksiyasi: Qo'lda aylantirganda barcha parraklar aylanadi",
+                  "Kesim: Ichki kompressor ko'rinadigan ochiq korpus",
+                  "Material: Kumush Silk PLA + Qora PETG",
+                  "Taglik: Aviatsiya stendi bilan",
+                  "Chop etish vaqti: ~10 soat"
+            ],
+            "description": "Haqiqiy reaktiv dvigatelning kichraytirilgan va ishlaydigan mexanik modeli. Muhandislar va aviatsiya ishqibozlari uchun ajoyib sovg'a."
+      },
+      {
+            "id": "model-fidget-spinner",
+            "category": "mechanical",
+            "categoryTitle": "Muhandislik & Avto",
+            "name": "Tishli G'ildirakli Antistress Spinner",
+            "subtitle": "Barmoqlar uchun planetar tishli mexanik o'yinchoq",
+            "priceUZS": 30000,
+            "priceUSD": 2.5,
+            "oldPriceUZS": 45000,
+            "badge": "🌀 Antistress",
+            "icon": "🌀",
+            "image": "models/fidget-spinner.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "7 × 7 × 1.2 sm",
+            "printTime": "1.2 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "Silk PLA (Oltin/Kamalak)",
+                  "PETG (Neon)"
+            ],
+            "useCases": [
+                  "Stressni kamaytirish",
+                  "Diqqatni jamlash",
+                  "Sovg'a"
+            ],
+            "specs": [
+                  "Diametri: 7 sm | Vazni: ~35 gramm",
+                  "Texnologiya: Print-in-Place (Podshipniksiz aylanadi)",
+                  "Mexanizm: 6 ta ichki tishli g'ildirak",
+                  "Material: Silliq Silk PLA",
+                  "Qatlam: 0.16 mm aniq tolerans",
+                  "Chop etish vaqti: ~1.2 soat"
+            ],
+            "description": "Bir qo'lda aylantiriladigan planetar tishli g'ildirakli antistress. Ish va o'qish paytida diqqatni jamlashga yordam beradi."
+      },
+      {
+            "id": "model-flexi-octopus",
+            "category": "articulated",
+            "categoryTitle": "Bo‘g‘inli & Flexi",
+            "name": "Harakatlanuvchi Bo'g'inli Sakkizoyoq",
+            "subtitle": "8 ta egiluvchan paypaslagichli mashhur Flexi o'yinchoq",
+            "priceUZS": 55000,
+            "priceUSD": 4.5,
+            "oldPriceUZS": 75000,
+            "badge": "🐙 Mashhur Flexi",
+            "icon": "🐙",
+            "image": "models/flexi-octopus.jpg",
+            "inStock": true,
+            "stockStatus": "Ustaxonada tayyor",
+            "dimensions": "16 × 16 × 5 sm",
+            "printTime": "3.5 soat",
+            "difficulty": "Oson",
+            "materials": [
+                  "Silk PLA (Kamalak/Binafsha)",
+                  "PLA+ (To'q sariq)"
+            ],
+            "useCases": [
+                  "Bolalar o'yinchog'i",
+                  "Stol bezagi",
+                  "Antistress"
+            ],
+            "specs": [
+                  "O'lcham: 16 sm | Vazni: ~70 gramm",
+                  "Texnologiya: Print-in-Place (Bir bo'lakda chop etiladi)",
+                  "Paypaslagichlar: 8 ta to'liq egiluvchan bo'g'in",
+                  "Material: Xavfsiz ekologik PLA / Silk PLA",
+                  "Qatlam: 0.16 mm silliq yuza",
+                  "Chop etish vaqti: ~3.5 soat"
+            ],
+            "description": "Dunyodagi eng mashhur Print-in-Place modellardan biri. Barcha 8 ta oyog'i erkin harakatlanadi va qo'lda yoqimli o'ynaladi."
+      },
+      {
+            "id": "model-lithophane-lamp",
+            "category": "decor",
+            "categoryTitle": "Uy Bezagi & Lampalar",
+            "name": "Shaxsiy Suratli Litofan Fotolampa",
+            "subtitle": "Sizning suratingiz tushirilgan 3D yoritgich (Chiroq yoqilganda ko'rinadi)",
+            "priceUZS": 110000,
+            "priceUSD": 9,
+            "oldPriceUZS": 140000,
+            "badge": "📸 Maxsus Buyurtma",
+            "icon": "🖼️",
+            "image": "models/lithophane-lamp.jpg",
+            "inStock": false,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "dimensions": "14 × 14 × 16 sm",
+            "printTime": "11 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "Oq Litofan PLA+",
+                  "Issiq oq LED baza"
+            ],
+            "useCases": [
+                  "Tug'ilgan kun sovg'asi",
+                  "To'y/Yubiley",
+                  "Oila surati"
+            ],
+            "specs": [
+                  "O'lcham: 14 × 16 sm (Silindr yoki kub shaklida)",
+                  "Suratlar: 1 dan 4 tagacha shaxsiy rasm joylash mumkin",
+                  "Aniqlik: 0.12 mm HD foto-relef",
+                  "Yoritish: USB orqali ishlaydigan issiq oq LED",
+                  "Material: Yorug'likni ideal o'tkazuvchi oq PLA",
+                  "Chop etish vaqti: ~11 soat"
+            ],
+            "description": "Oddiy holatda oq silindrdek ko'rinadi, lekin chiroq yoqilganda sizning suratingiz haqiqiy oq-qora fotosuratdek jonlanadi!"
+      },
+      {
+            "id": "model-registan-maket",
+            "category": "architecture",
+            "categoryTitle": "Arxitektura & Maket",
+            "name": "Samarqand Registon Maydoni Mini Maketi",
+            "subtitle": "3 ta madrasa majmuasining batafsil me'moriy 3D suveniri",
+            "priceUZS": 150000,
+            "priceUSD": 12,
+            "oldPriceUZS": 195000,
+            "badge": "🕌 Milliy Meros",
+            "icon": "🕌",
+            "image": "models/registan-maket.jpg",
+            "inStock": false,
+            "stockStatus": "Buyurtmaga (24 soat)",
+            "dimensions": "22 × 18 × 8 sm",
+            "printTime": "10 soat",
+            "difficulty": "Murakkab",
+            "materials": [
+                  "Marble PLA (Marmar)",
+                  "Silk PLA (Oltin/Firuza)",
+                  "PLA+ (Oq)"
+            ],
+            "useCases": [
+                  "Xorijiy mehmonlarga sovg'a",
+                  "Ofis bezagi",
+                  "Kolleksiya"
+            ],
+            "specs": [
+                  "O'lcham: 22 × 18 × 8 sm",
+                  "Tarkibi: Ulug'bek, Sherdor va Tillakori madrasalari",
+                  "Aniqlik: 0.12 mm (Gumbaz va minoralar aniq)",
+                  "Material: Marmar effektli PLA yoki Oq/Oltin PLA",
+                  "Taglik: 'Samarkand - Registan' yozuvli baza",
+                  "Chop etish vaqti: ~10 soat"
+            ],
+            "description": "O'zbekistonning faxri — Samarqand Registon majmuasining 3D bosma mini maketi. Mehmonlar va rahbarlar uchun eng munosib milliy sovg'a."
       }
-    ];
+];
   }
 
   getFilteredProducts() {
@@ -468,10 +1097,23 @@ export class CrealityShop {
                 <h3 class="product-name">${p.name}</h3>
                 <p class="product-subtitle">${p.subtitle || ''}</p>
 
+                <!-- Qisqa Texnik Ma'lumotlar -->
+                <div class="product-meta-pills">
+                  ${p.dimensions ? `<span class="meta-pill" title="O'lchami">📐 ${p.dimensions}</span>` : ''}
+                  ${p.printTime ? `<span class="meta-pill" title="Chop etish vaqti">⏱️ ${p.printTime}</span>` : ''}
+                  ${p.difficulty ? `<span class="meta-pill" title="Murakkablik">⚙️ ${p.difficulty}</span>` : ''}
+                </div>
+
                 <!-- Texnik xususiyatlar ro'yxati -->
                 <ul class="product-specs-list">
-                  ${(p.specs || []).slice(0, 3).map(s => `<li>• ${s}</li>`).join('')}
+                  ${(p.specs || []).slice(0, 4).map(s => `<li>• ${s}</li>`).join('')}
                 </ul>
+
+                ${p.materials && p.materials.length > 0 ? `
+                  <div class="product-materials-row">
+                    ${p.materials.slice(0, 3).map(m => `<span class="material-chip">${m}</span>`).join('')}
+                  </div>
+                ` : ''}
 
                 <!-- Narxlar Maydoni -->
                 <div class="product-pricing-box">
@@ -484,8 +1126,11 @@ export class CrealityShop {
 
                 <!-- Harakat Tugmalari -->
                 <div class="product-card-actions">
+                  <button type="button" class="btn-detail-product" data-detail-id="${p.id}">
+                    ℹ️ Batafsil
+                  </button>
                   <button type="button" class="btn-order-product" data-order-id="${p.id}">
-                    🖨️ Chop Etishga Buyurtma
+                    🖨️ Buyurtma
                   </button>
                 </div>
 
@@ -652,6 +1297,72 @@ export class CrealityShop {
           </div>
         </div>
 
+        <!-- ℹ️ MAHSULOT BATAFSIL MODALI -->
+        <div class="shop-modal-backdrop" id="product-detail-modal" style="display: none;">
+          <div class="shop-modal-card detail-modal-card">
+            <div class="shop-modal-header">
+              <div class="s-modal-title">
+                <span class="s-m-icon" id="detail-modal-icon">📦</span>
+                <div>
+                  <h3 id="detail-modal-name">Model nomi</h3>
+                  <small id="detail-modal-category">Kategoriya</small>
+                </div>
+              </div>
+              <button type="button" class="shop-modal-close" id="btn-close-detail">✕</button>
+            </div>
+
+            <div class="detail-modal-body">
+              <div class="detail-image-wrap">
+                <img id="detail-modal-img" src="" alt="3D Model" />
+              </div>
+
+              <div class="detail-info-wrap">
+                <p id="detail-modal-desc" class="detail-desc-text"></p>
+
+                <div class="detail-meta-grid">
+                  <div class="detail-meta-item">
+                    <span class="dm-label">📐 O'lchami</span>
+                    <strong id="detail-modal-dim">-</strong>
+                  </div>
+                  <div class="detail-meta-item">
+                    <span class="dm-label">⏱️ Chop vaqti</span>
+                    <strong id="detail-modal-time">-</strong>
+                  </div>
+                  <div class="detail-meta-item">
+                    <span class="dm-label">⚙️ Murakkablik</span>
+                    <strong id="detail-modal-diff">-</strong>
+                  </div>
+                  <div class="detail-meta-item">
+                    <span class="dm-label">💰 Narxi</span>
+                    <strong id="detail-modal-price" style="color: #00d26a;">-</strong>
+                  </div>
+                </div>
+
+                <div class="detail-section">
+                  <h4>🔧 Texnik Xususiyatlar</h4>
+                  <ul id="detail-modal-specs" class="detail-specs-list"></ul>
+                </div>
+
+                <div class="detail-section">
+                  <h4>🧵 Mavjud Materiallar</h4>
+                  <div id="detail-modal-materials" class="product-materials-row"></div>
+                </div>
+
+                <div class="detail-section">
+                  <h4>🎯 Qo'llanilish Sohalari</h4>
+                  <div id="detail-modal-usecases" class="product-materials-row"></div>
+                </div>
+
+                <div class="shop-modal-actions" style="margin-top: 1rem;">
+                  <button type="button" class="btn-submit-shop-order" id="btn-detail-order-now">
+                    🖨️ Chop Etishga Buyurtma Berish
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- 🔐 ADMIN PIN MODAL -->
         <div class="shop-modal-backdrop" id="shop-pin-modal" style="display: none;">
           <div class="shop-modal-card pin-card">
@@ -810,7 +1521,7 @@ export class CrealityShop {
             inStock: newInStock,
             stockStatus: newStockStatus
           };
-          localStorage.setItem('cached_models_v3', JSON.stringify(this.products));
+          localStorage.setItem('cached_models_v4', JSON.stringify(this.products));
         }
 
         // Serverga saqlash
@@ -847,6 +1558,66 @@ export class CrealityShop {
     if (btnCancelEdit && editModal) {
       btnCancelEdit.addEventListener('click', () => {
         editModal.style.display = 'none';
+      });
+    }
+
+    // 4.5. Mahsulot batafsil modali
+    const detailBtns = this.mount.querySelectorAll('[data-detail-id]');
+    const detailModal = this.mount.querySelector('#product-detail-modal');
+    const btnCloseDetail = this.mount.querySelector('#btn-close-detail');
+    const btnDetailOrderNow = this.mount.querySelector('#btn-detail-order-now');
+    let currentDetailProd = null;
+
+    detailBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const prodId = btn.getAttribute('data-detail-id');
+        const prod = this.products.find(p => p.id === prodId);
+        if (prod && detailModal) {
+          currentDetailProd = prod;
+          this.mount.querySelector('#detail-modal-icon').textContent = prod.icon || '📦';
+          this.mount.querySelector('#detail-modal-name').textContent = prod.name;
+          this.mount.querySelector('#detail-modal-category').textContent = prod.categoryTitle || '3D Model';
+          const imgEl = this.mount.querySelector('#detail-modal-img');
+          if (imgEl) {
+            imgEl.src = prod.image || '';
+            imgEl.style.display = prod.image ? 'block' : 'none';
+          }
+          this.mount.querySelector('#detail-modal-desc').textContent = prod.description || prod.subtitle || '';
+          this.mount.querySelector('#detail-modal-dim').textContent = prod.dimensions || 'Standart';
+          this.mount.querySelector('#detail-modal-time').textContent = prod.printTime || '4-6 soat';
+          this.mount.querySelector('#detail-modal-diff').textContent = prod.difficulty || "O'rta";
+          this.mount.querySelector('#detail-modal-price').textContent = this.formatPrice(prod.priceUZS, prod.priceUSD);
+
+          const specsEl = this.mount.querySelector('#detail-modal-specs');
+          if (specsEl) {
+            specsEl.innerHTML = (prod.specs || []).map(s => `<li>• ${s}</li>`).join('');
+          }
+          const matEl = this.mount.querySelector('#detail-modal-materials');
+          if (matEl) {
+            matEl.innerHTML = (prod.materials || ['PLA+', 'PETG']).map(m => `<span class="material-chip">${m}</span>`).join('');
+          }
+          const useEl = this.mount.querySelector('#detail-modal-usecases');
+          if (useEl) {
+            useEl.innerHTML = (prod.useCases || ["Sovg'a", 'Dekor']).map(u => `<span class="material-chip usecase-chip">${u}</span>`).join('');
+          }
+          detailModal.style.display = 'flex';
+        }
+      });
+    });
+
+    if (btnCloseDetail && detailModal) {
+      btnCloseDetail.addEventListener('click', () => {
+        detailModal.style.display = 'none';
+      });
+    }
+
+    if (btnDetailOrderNow && detailModal) {
+      btnDetailOrderNow.addEventListener('click', () => {
+        detailModal.style.display = 'none';
+        if (currentDetailProd) {
+          const orderBtn = this.mount.querySelector(`[data-order-id="${currentDetailProd.id}"]`);
+          if (orderBtn) orderBtn.click();
+        }
       });
     }
 
