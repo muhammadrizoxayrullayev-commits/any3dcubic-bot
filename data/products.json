@@ -37,6 +37,16 @@
       "Antistress o'yinchoq",
       "Ish stoli bezagi",
       "Sovg'a"
+    ],
+    "images": [
+      "models/crystal-dragon.jpg",
+      "models/crystal-dragon-2.jpg",
+      "models/crystal-dragon-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -75,6 +85,16 @@
       "Kospley",
       "Kolleksiya",
       "Sovg'a"
+    ],
+    "images": [
+      "models/katana.jpg",
+      "models/katana-2.jpg",
+      "models/katana-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -113,6 +133,16 @@
       "Kolleksiya",
       "LED tungi chiroq",
       "Geymer xonasi bezagi"
+    ],
+    "images": [
+      "models/ironman.jpg",
+      "models/ironman-2.jpg",
+      "models/ironman-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -151,6 +181,16 @@
       "Geymer stoli bezagi",
       "Kolleksiya",
       "Sovg'a"
+    ],
+    "images": [
+      "models/samurai.jpg",
+      "models/samurai-2.jpg",
+      "models/samurai-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -189,6 +229,16 @@
       "Ta'lim va STEM",
       "Mexanika namoyishi",
       "Stol o'yinchog'i"
+    ],
+    "images": [
+      "models/gearbox.jpg",
+      "models/gearbox-2.jpg",
+      "models/gearbox-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -227,6 +277,16 @@
       "FPV Dron yig'ish",
       "Sport uchishlari",
       "Ta'mirlash"
+    ],
+    "images": [
+      "models/drone.jpg",
+      "models/drone-2.jpg",
+      "models/drone-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -265,6 +325,16 @@
       "Yotoqxona chirog'i",
       "Romantik sovg'a",
       "Interyer bezagi"
+    ],
+    "images": [
+      "models/moon-lamp.jpg",
+      "models/moon-lamp-2.jpg",
+      "models/moon-lamp-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -303,6 +373,16 @@
       "PS5 / Xbox geympad",
       "Quloqchin ushlagich",
       "Geymer stoli"
+    ],
+    "images": [
+      "models/stand.jpg",
+      "models/stand-2.jpg",
+      "models/stand-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -341,6 +421,16 @@
       "Milliy suvenir",
       "Ofis bezagi",
       "Mehmonlarga sovg'a"
+    ],
+    "images": [
+      "models/tv-tower.jpg",
+      "models/tv-tower-2.jpg",
+      "models/tv-tower-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -379,6 +469,16 @@
       "Arxitektura taqdimoti",
       "Qurilish loyihasi",
       "Interyer maketi"
+    ],
+    "images": [
+      "models/villa.jpg",
+      "models/villa-2.jpg",
+      "models/villa-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -417,6 +517,16 @@
       "Guldon",
       "Zamonaviy uy bezagi",
       "Sovg'a"
+    ],
+    "images": [
+      "models/vase.jpg",
+      "models/vase-2.jpg",
+      "models/vase-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -455,6 +565,16 @@
       "Bolalar o'yinchog'i",
       "Kalit ilgich (kichik)",
       "Antistress"
+    ],
+    "images": [
+      "models/flexi-rex.jpg",
+      "models/flexi-rex-2.jpg",
+      "models/flexi-rex-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
     ]
   },
   {
@@ -492,7 +612,17 @@
       "Holati: Silliqlangan va gruntlangan",
       "Chop etish vaqti: ~7.5 soat"
     ],
-    "description": "Jujutsu Kaisen animesining eng mashhur qahramoni Gojo Satoruning 3D byusti. Soch tolalari va kiyim burmalari 0.12 mm aniqlikda chop etiladi."
+    "description": "Jujutsu Kaisen animesining eng mashhur qahramoni Gojo Satoruning 3D byusti. Soch tolalari va kiyim burmalari 0.12 mm aniqlikda chop etiladi.",
+    "images": [
+      "models/gojo-satoru.jpg",
+      "models/gojo-satoru-2.jpg",
+      "models/gojo-satoru-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-batman-bust",
@@ -529,7 +659,17 @@
       "To'ldirish: 20% mustahkam struktura",
       "Chop etish vaqti: ~8.5 soat"
     ],
-    "description": "Kristofer Nolanning 'Dark Knight' uslubidagi Batman byusti. Mat qora plastikda chop etilganda xuddi quyma haykaldek ko'rinadi."
+    "description": "Kristofer Nolanning 'Dark Knight' uslubidagi Batman byusti. Mat qora plastikda chop etilganda xuddi quyma haykaldek ko'rinadi.",
+    "images": [
+      "models/batman-bust.jpg",
+      "models/batman-bust-2.jpg",
+      "models/batman-bust-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-mandalorian-helmet",
@@ -566,7 +706,17 @@
       "Izoh: 1:1 kiyiladigan o'lchamda ham buyurtma berish mumkin",
       "Chop etish vaqti: ~9 soat"
     ],
-    "description": "Mashhur Mandalorian serialidagi Beskar dubulg'asi. Metallik kumush Silk PLA da chop etilgani uchun haqiqiy po'latdek jilvalanadi."
+    "description": "Mashhur Mandalorian serialidagi Beskar dubulg'asi. Metallik kumush Silk PLA da chop etilgani uchun haqiqiy po'latdek jilvalanadi.",
+    "images": [
+      "models/mandalorian-helmet.jpg",
+      "models/mandalorian-helmet-2.jpg",
+      "models/mandalorian-helmet-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-phone-stand",
@@ -602,7 +752,17 @@
       "Vazni: ~45 gramm (Cho'ntakka sig'adi)",
       "Chop etish vaqti: ~1.5 soat"
     ],
-    "description": "Ish stolida yoki safarda telefonni qulay joylashtirish uchun yig'iladigan mustahkam 3D stend."
+    "description": "Ish stolida yoki safarda telefonni qulay joylashtirish uchun yig'iladigan mustahkam 3D stend.",
+    "images": [
+      "models/phone-stand.jpg",
+      "models/phone-stand-2.jpg",
+      "models/phone-stand-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-mini-chess",
@@ -638,7 +798,17 @@
       "Dizayn: Zamonaviy Bauhaus geometriyasi",
       "Chop etish vaqti: ~7 soat"
     ],
-    "description": "Klassik shaxmatning zamonaviy geometrik talqini. Marmar va mat qora ranglar uyg'unligi har qanday interyerga ko'rk beradi."
+    "description": "Klassik shaxmatning zamonaviy geometrik talqini. Marmar va mat qora ranglar uyg'unligi har qanday interyerga ko'rk beradi.",
+    "images": [
+      "models/mini-chess.jpg",
+      "models/mini-chess-2.jpg",
+      "models/mini-chess-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-hex-planter",
@@ -675,7 +845,17 @@
       "Vazni: ~95 gramm",
       "Chop etish vaqti: ~3.5 soat"
     ],
-    "description": "Sukkulent va kaktuslar uchun maxsus drenaj tizimiga ega zamonaviy olti burchakli gultuvak."
+    "description": "Sukkulent va kaktuslar uchun maxsus drenaj tizimiga ega zamonaviy olti burchakli gultuvak.",
+    "images": [
+      "models/hex-planter.jpg",
+      "models/hex-planter-2.jpg",
+      "models/hex-planter-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-cable-organizer",
@@ -711,7 +891,17 @@
       "Vazni: ~60 gramm",
       "Chop etish vaqti: ~2 soat"
     ],
-    "description": "Ish stolingizdagi barcha zaryadlovchi va kompyuter simlarini tartibga soluvchi amaliy 3D organayzer."
+    "description": "Ish stolingizdagi barcha zaryadlovchi va kompyuter simlarini tartibga soluvchi amaliy 3D organayzer.",
+    "images": [
+      "models/cable-organizer.jpg",
+      "models/cable-organizer-2.jpg",
+      "models/cable-organizer-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-mini-turbine",
@@ -747,7 +937,17 @@
       "Taglik: Aviatsiya stendi bilan",
       "Chop etish vaqti: ~10 soat"
     ],
-    "description": "Haqiqiy reaktiv dvigatelning kichraytirilgan va ishlaydigan mexanik modeli. Muhandislar va aviatsiya ishqibozlari uchun ajoyib sovg'a."
+    "description": "Haqiqiy reaktiv dvigatelning kichraytirilgan va ishlaydigan mexanik modeli. Muhandislar va aviatsiya ishqibozlari uchun ajoyib sovg'a.",
+    "images": [
+      "models/mini-turbine.jpg",
+      "models/mini-turbine-2.jpg",
+      "models/mini-turbine-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-fidget-spinner",
@@ -783,7 +983,17 @@
       "Qatlam: 0.16 mm aniq tolerans",
       "Chop etish vaqti: ~1.2 soat"
     ],
-    "description": "Bir qo'lda aylantiriladigan planetar tishli g'ildirakli antistress. Ish va o'qish paytida diqqatni jamlashga yordam beradi."
+    "description": "Bir qo'lda aylantiriladigan planetar tishli g'ildirakli antistress. Ish va o'qish paytida diqqatni jamlashga yordam beradi.",
+    "images": [
+      "models/fidget-spinner.jpg",
+      "models/fidget-spinner-2.jpg",
+      "models/fidget-spinner-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-flexi-octopus",
@@ -819,7 +1029,17 @@
       "Qatlam: 0.16 mm silliq yuza",
       "Chop etish vaqti: ~3.5 soat"
     ],
-    "description": "Dunyodagi eng mashhur Print-in-Place modellardan biri. Barcha 8 ta oyog'i erkin harakatlanadi va qo'lda yoqimli o'ynaladi."
+    "description": "Dunyodagi eng mashhur Print-in-Place modellardan biri. Barcha 8 ta oyog'i erkin harakatlanadi va qo'lda yoqimli o'ynaladi.",
+    "images": [
+      "models/flexi-octopus.jpg",
+      "models/flexi-octopus-2.jpg",
+      "models/flexi-octopus-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-lithophane-lamp",
@@ -855,7 +1075,17 @@
       "Material: Yorug'likni ideal o'tkazuvchi oq PLA",
       "Chop etish vaqti: ~11 soat"
     ],
-    "description": "Oddiy holatda oq silindrdek ko'rinadi, lekin chiroq yoqilganda sizning suratingiz haqiqiy oq-qora fotosuratdek jonlanadi!"
+    "description": "Oddiy holatda oq silindrdek ko'rinadi, lekin chiroq yoqilganda sizning suratingiz haqiqiy oq-qora fotosuratdek jonlanadi!",
+    "images": [
+      "models/lithophane-lamp.jpg",
+      "models/lithophane-lamp-2.jpg",
+      "models/lithophane-lamp-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   },
   {
     "id": "model-registan-maket",
@@ -892,6 +1122,16 @@
       "Taglik: 'Samarkand - Registan' yozuvli baza",
       "Chop etish vaqti: ~10 soat"
     ],
-    "description": "O'zbekistonning faxri — Samarqand Registon majmuasining 3D bosma mini maketi. Mehmonlar va rahbarlar uchun eng munosib milliy sovg'a."
+    "description": "O'zbekistonning faxri — Samarqand Registon majmuasining 3D bosma mini maketi. Mehmonlar va rahbarlar uchun eng munosib milliy sovg'a.",
+    "images": [
+      "models/registan-maket.jpg",
+      "models/registan-maket-2.jpg",
+      "models/registan-maket-3.jpg"
+    ],
+    "imageCaptions": [
+      "🖨️ 3D Chop etilgan asosiy namuna",
+      "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+      "⚙️ Ishlatish / interyer / rang varianti"
+    ]
   }
 ]

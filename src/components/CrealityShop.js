@@ -60,7 +60,7 @@ export class CrealityShop {
         const data = await res.json();
         if (data.ok && Array.isArray(data.products) && data.products.length > 0) {
           this.products = data.products;
-          localStorage.setItem('cached_models_v4', JSON.stringify(this.products));
+          localStorage.setItem('cached_models_v5', JSON.stringify(this.products));
           return;
         }
       }
@@ -70,7 +70,7 @@ export class CrealityShop {
 
     // LocalStorage fallback
     try {
-      const cached = JSON.parse(localStorage.getItem('cached_models_v4') || '[]');
+      const cached = JSON.parse(localStorage.getItem('cached_models_v5') || '[]');
       if (cached.length > 0) {
         this.products = cached;
         return;
@@ -79,7 +79,7 @@ export class CrealityShop {
 
     // Agar kesh bo'sh bo'lsa default Creality modellari
     this.products = this.getDefaultModels();
-    localStorage.setItem('cached_models_v4', JSON.stringify(this.products));
+    localStorage.setItem('cached_models_v5', JSON.stringify(this.products));
   }
 
   getDefaultModels() {
@@ -122,6 +122,16 @@ export class CrealityShop {
                   "Antistress o'yinchoq",
                   "Ish stoli bezagi",
                   "Sovg'a"
+            ],
+            "images": [
+                  "models/crystal-dragon.jpg",
+                  "models/crystal-dragon-2.jpg",
+                  "models/crystal-dragon-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -160,6 +170,16 @@ export class CrealityShop {
                   "Kospley",
                   "Kolleksiya",
                   "Sovg'a"
+            ],
+            "images": [
+                  "models/katana.jpg",
+                  "models/katana-2.jpg",
+                  "models/katana-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -198,6 +218,16 @@ export class CrealityShop {
                   "Kolleksiya",
                   "LED tungi chiroq",
                   "Geymer xonasi bezagi"
+            ],
+            "images": [
+                  "models/ironman.jpg",
+                  "models/ironman-2.jpg",
+                  "models/ironman-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -236,6 +266,16 @@ export class CrealityShop {
                   "Geymer stoli bezagi",
                   "Kolleksiya",
                   "Sovg'a"
+            ],
+            "images": [
+                  "models/samurai.jpg",
+                  "models/samurai-2.jpg",
+                  "models/samurai-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -274,6 +314,16 @@ export class CrealityShop {
                   "Ta'lim va STEM",
                   "Mexanika namoyishi",
                   "Stol o'yinchog'i"
+            ],
+            "images": [
+                  "models/gearbox.jpg",
+                  "models/gearbox-2.jpg",
+                  "models/gearbox-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -312,6 +362,16 @@ export class CrealityShop {
                   "FPV Dron yig'ish",
                   "Sport uchishlari",
                   "Ta'mirlash"
+            ],
+            "images": [
+                  "models/drone.jpg",
+                  "models/drone-2.jpg",
+                  "models/drone-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -350,6 +410,16 @@ export class CrealityShop {
                   "Yotoqxona chirog'i",
                   "Romantik sovg'a",
                   "Interyer bezagi"
+            ],
+            "images": [
+                  "models/moon-lamp.jpg",
+                  "models/moon-lamp-2.jpg",
+                  "models/moon-lamp-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -388,6 +458,16 @@ export class CrealityShop {
                   "PS5 / Xbox geympad",
                   "Quloqchin ushlagich",
                   "Geymer stoli"
+            ],
+            "images": [
+                  "models/stand.jpg",
+                  "models/stand-2.jpg",
+                  "models/stand-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -426,6 +506,16 @@ export class CrealityShop {
                   "Milliy suvenir",
                   "Ofis bezagi",
                   "Mehmonlarga sovg'a"
+            ],
+            "images": [
+                  "models/tv-tower.jpg",
+                  "models/tv-tower-2.jpg",
+                  "models/tv-tower-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -464,6 +554,16 @@ export class CrealityShop {
                   "Arxitektura taqdimoti",
                   "Qurilish loyihasi",
                   "Interyer maketi"
+            ],
+            "images": [
+                  "models/villa.jpg",
+                  "models/villa-2.jpg",
+                  "models/villa-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -502,6 +602,16 @@ export class CrealityShop {
                   "Guldon",
                   "Zamonaviy uy bezagi",
                   "Sovg'a"
+            ],
+            "images": [
+                  "models/vase.jpg",
+                  "models/vase-2.jpg",
+                  "models/vase-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -540,6 +650,16 @@ export class CrealityShop {
                   "Bolalar o'yinchog'i",
                   "Kalit ilgich (kichik)",
                   "Antistress"
+            ],
+            "images": [
+                  "models/flexi-rex.jpg",
+                  "models/flexi-rex-2.jpg",
+                  "models/flexi-rex-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
             ]
       },
       {
@@ -577,7 +697,17 @@ export class CrealityShop {
                   "Holati: Silliqlangan va gruntlangan",
                   "Chop etish vaqti: ~7.5 soat"
             ],
-            "description": "Jujutsu Kaisen animesining eng mashhur qahramoni Gojo Satoruning 3D byusti. Soch tolalari va kiyim burmalari 0.12 mm aniqlikda chop etiladi."
+            "description": "Jujutsu Kaisen animesining eng mashhur qahramoni Gojo Satoruning 3D byusti. Soch tolalari va kiyim burmalari 0.12 mm aniqlikda chop etiladi.",
+            "images": [
+                  "models/gojo-satoru.jpg",
+                  "models/gojo-satoru-2.jpg",
+                  "models/gojo-satoru-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-batman-bust",
@@ -614,7 +744,17 @@ export class CrealityShop {
                   "To'ldirish: 20% mustahkam struktura",
                   "Chop etish vaqti: ~8.5 soat"
             ],
-            "description": "Kristofer Nolanning 'Dark Knight' uslubidagi Batman byusti. Mat qora plastikda chop etilganda xuddi quyma haykaldek ko'rinadi."
+            "description": "Kristofer Nolanning 'Dark Knight' uslubidagi Batman byusti. Mat qora plastikda chop etilganda xuddi quyma haykaldek ko'rinadi.",
+            "images": [
+                  "models/batman-bust.jpg",
+                  "models/batman-bust-2.jpg",
+                  "models/batman-bust-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-mandalorian-helmet",
@@ -651,7 +791,17 @@ export class CrealityShop {
                   "Izoh: 1:1 kiyiladigan o'lchamda ham buyurtma berish mumkin",
                   "Chop etish vaqti: ~9 soat"
             ],
-            "description": "Mashhur Mandalorian serialidagi Beskar dubulg'asi. Metallik kumush Silk PLA da chop etilgani uchun haqiqiy po'latdek jilvalanadi."
+            "description": "Mashhur Mandalorian serialidagi Beskar dubulg'asi. Metallik kumush Silk PLA da chop etilgani uchun haqiqiy po'latdek jilvalanadi.",
+            "images": [
+                  "models/mandalorian-helmet.jpg",
+                  "models/mandalorian-helmet-2.jpg",
+                  "models/mandalorian-helmet-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-phone-stand",
@@ -687,7 +837,17 @@ export class CrealityShop {
                   "Vazni: ~45 gramm (Cho'ntakka sig'adi)",
                   "Chop etish vaqti: ~1.5 soat"
             ],
-            "description": "Ish stolida yoki safarda telefonni qulay joylashtirish uchun yig'iladigan mustahkam 3D stend."
+            "description": "Ish stolida yoki safarda telefonni qulay joylashtirish uchun yig'iladigan mustahkam 3D stend.",
+            "images": [
+                  "models/phone-stand.jpg",
+                  "models/phone-stand-2.jpg",
+                  "models/phone-stand-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-mini-chess",
@@ -723,7 +883,17 @@ export class CrealityShop {
                   "Dizayn: Zamonaviy Bauhaus geometriyasi",
                   "Chop etish vaqti: ~7 soat"
             ],
-            "description": "Klassik shaxmatning zamonaviy geometrik talqini. Marmar va mat qora ranglar uyg'unligi har qanday interyerga ko'rk beradi."
+            "description": "Klassik shaxmatning zamonaviy geometrik talqini. Marmar va mat qora ranglar uyg'unligi har qanday interyerga ko'rk beradi.",
+            "images": [
+                  "models/mini-chess.jpg",
+                  "models/mini-chess-2.jpg",
+                  "models/mini-chess-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-hex-planter",
@@ -760,7 +930,17 @@ export class CrealityShop {
                   "Vazni: ~95 gramm",
                   "Chop etish vaqti: ~3.5 soat"
             ],
-            "description": "Sukkulent va kaktuslar uchun maxsus drenaj tizimiga ega zamonaviy olti burchakli gultuvak."
+            "description": "Sukkulent va kaktuslar uchun maxsus drenaj tizimiga ega zamonaviy olti burchakli gultuvak.",
+            "images": [
+                  "models/hex-planter.jpg",
+                  "models/hex-planter-2.jpg",
+                  "models/hex-planter-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-cable-organizer",
@@ -796,7 +976,17 @@ export class CrealityShop {
                   "Vazni: ~60 gramm",
                   "Chop etish vaqti: ~2 soat"
             ],
-            "description": "Ish stolingizdagi barcha zaryadlovchi va kompyuter simlarini tartibga soluvchi amaliy 3D organayzer."
+            "description": "Ish stolingizdagi barcha zaryadlovchi va kompyuter simlarini tartibga soluvchi amaliy 3D organayzer.",
+            "images": [
+                  "models/cable-organizer.jpg",
+                  "models/cable-organizer-2.jpg",
+                  "models/cable-organizer-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-mini-turbine",
@@ -832,7 +1022,17 @@ export class CrealityShop {
                   "Taglik: Aviatsiya stendi bilan",
                   "Chop etish vaqti: ~10 soat"
             ],
-            "description": "Haqiqiy reaktiv dvigatelning kichraytirilgan va ishlaydigan mexanik modeli. Muhandislar va aviatsiya ishqibozlari uchun ajoyib sovg'a."
+            "description": "Haqiqiy reaktiv dvigatelning kichraytirilgan va ishlaydigan mexanik modeli. Muhandislar va aviatsiya ishqibozlari uchun ajoyib sovg'a.",
+            "images": [
+                  "models/mini-turbine.jpg",
+                  "models/mini-turbine-2.jpg",
+                  "models/mini-turbine-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-fidget-spinner",
@@ -868,7 +1068,17 @@ export class CrealityShop {
                   "Qatlam: 0.16 mm aniq tolerans",
                   "Chop etish vaqti: ~1.2 soat"
             ],
-            "description": "Bir qo'lda aylantiriladigan planetar tishli g'ildirakli antistress. Ish va o'qish paytida diqqatni jamlashga yordam beradi."
+            "description": "Bir qo'lda aylantiriladigan planetar tishli g'ildirakli antistress. Ish va o'qish paytida diqqatni jamlashga yordam beradi.",
+            "images": [
+                  "models/fidget-spinner.jpg",
+                  "models/fidget-spinner-2.jpg",
+                  "models/fidget-spinner-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-flexi-octopus",
@@ -904,7 +1114,17 @@ export class CrealityShop {
                   "Qatlam: 0.16 mm silliq yuza",
                   "Chop etish vaqti: ~3.5 soat"
             ],
-            "description": "Dunyodagi eng mashhur Print-in-Place modellardan biri. Barcha 8 ta oyog'i erkin harakatlanadi va qo'lda yoqimli o'ynaladi."
+            "description": "Dunyodagi eng mashhur Print-in-Place modellardan biri. Barcha 8 ta oyog'i erkin harakatlanadi va qo'lda yoqimli o'ynaladi.",
+            "images": [
+                  "models/flexi-octopus.jpg",
+                  "models/flexi-octopus-2.jpg",
+                  "models/flexi-octopus-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-lithophane-lamp",
@@ -940,7 +1160,17 @@ export class CrealityShop {
                   "Material: Yorug'likni ideal o'tkazuvchi oq PLA",
                   "Chop etish vaqti: ~11 soat"
             ],
-            "description": "Oddiy holatda oq silindrdek ko'rinadi, lekin chiroq yoqilganda sizning suratingiz haqiqiy oq-qora fotosuratdek jonlanadi!"
+            "description": "Oddiy holatda oq silindrdek ko'rinadi, lekin chiroq yoqilganda sizning suratingiz haqiqiy oq-qora fotosuratdek jonlanadi!",
+            "images": [
+                  "models/lithophane-lamp.jpg",
+                  "models/lithophane-lamp-2.jpg",
+                  "models/lithophane-lamp-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       },
       {
             "id": "model-registan-maket",
@@ -977,7 +1207,17 @@ export class CrealityShop {
                   "Taglik: 'Samarkand - Registan' yozuvli baza",
                   "Chop etish vaqti: ~10 soat"
             ],
-            "description": "O'zbekistonning faxri — Samarqand Registon majmuasining 3D bosma mini maketi. Mehmonlar va rahbarlar uchun eng munosib milliy sovg'a."
+            "description": "O'zbekistonning faxri — Samarqand Registon majmuasining 3D bosma mini maketi. Mehmonlar va rahbarlar uchun eng munosib milliy sovg'a.",
+            "images": [
+                  "models/registan-maket.jpg",
+                  "models/registan-maket-2.jpg",
+                  "models/registan-maket-3.jpg"
+            ],
+            "imageCaptions": [
+                  "🖨️ 3D Chop etilgan asosiy namuna",
+                  "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+                  "⚙️ Ishlatish / interyer / rang varianti"
+            ]
       }
 ];
   }
@@ -1083,13 +1323,14 @@ export class CrealityShop {
               </div>
 
               <!-- Model Vizual Qutisi -->
-              <div class="product-visual-box">
+              <div class="product-visual-box" data-detail-trigger="${p.id}" title="Rasmlarni va to‘liq ma'lumotni ko‘rish uchun bosing">
                 ${p.image ? `
                   <img src="${p.image}" alt="${p.name}" class="product-img" loading="lazy" onerror="this.style.display='none'; if(this.nextElementSibling) this.nextElementSibling.style.display='flex';" />
                   <div class="product-icon-frame" style="display: none;">${p.icon || '💎'}</div>
                 ` : `
                   <div class="product-icon-frame">${p.icon || '💎'}</div>
                 `}
+                <div class="card-gallery-pill">📸 ${(p.images || [p.image]).length} ta rasm</div>
                 <div class="product-category-tag">${p.categoryTitle || 'Creality 3D'}</div>
               </div>
 
@@ -1312,8 +1553,20 @@ export class CrealityShop {
             </div>
 
             <div class="detail-modal-body">
-              <div class="detail-image-wrap">
-                <img id="detail-modal-img" src="" alt="3D Model" />
+              <div class="detail-gallery-container">
+                <div class="detail-main-img-box">
+                  <img id="detail-modal-img" src="" alt="3D Model" />
+                  <div id="detail-img-badge" class="detail-img-badge">1 / 3</div>
+                  <button type="button" class="gallery-nav-btn prev" id="btn-gallery-prev" title="Oldingi rasm">‹</button>
+                  <button type="button" class="gallery-nav-btn next" id="btn-gallery-next" title="Keyingi rasm">›</button>
+                </div>
+                <div id="detail-img-caption" class="detail-img-caption">
+                  🖨️ 3D Chop etilgan asosiy namuna
+                </div>
+                <div id="detail-modal-thumbs" class="detail-thumbs-row"></div>
+                <div class="detail-quality-notice">
+                  💡 <b>Haqiqiy 3D bosma:</b> Rasmlarda modelning tuzilishi, harakatlanuvchi bo‘g‘inlari va Toshkent ustaxonamizda chiqadigan real sifati ko‘rsatilgan.
+                </div>
               </div>
 
               <div class="detail-info-wrap">
@@ -1521,7 +1774,7 @@ export class CrealityShop {
             inStock: newInStock,
             stockStatus: newStockStatus
           };
-          localStorage.setItem('cached_models_v4', JSON.stringify(this.products));
+          localStorage.setItem('cached_models_v5', JSON.stringify(this.products));
         }
 
         // Serverga saqlash
@@ -1561,49 +1814,124 @@ export class CrealityShop {
       });
     }
 
-    // 4.5. Mahsulot batafsil modali
-    const detailBtns = this.mount.querySelectorAll('[data-detail-id]');
+    // 4.5. Mahsulot batafsil modali (Interaktiv 3-Rasmli Galereya)
     const detailModal = this.mount.querySelector('#product-detail-modal');
     const btnCloseDetail = this.mount.querySelector('#btn-close-detail');
     const btnDetailOrderNow = this.mount.querySelector('#btn-detail-order-now');
+    const btnGalleryPrev = this.mount.querySelector('#btn-gallery-prev');
+    const btnGalleryNext = this.mount.querySelector('#btn-gallery-next');
+    const mainImgEl = this.mount.querySelector('#detail-modal-img');
+    const imgBadgeEl = this.mount.querySelector('#detail-img-badge');
+    const imgCaptionEl = this.mount.querySelector('#detail-img-caption');
+    const thumbsContainer = this.mount.querySelector('#detail-modal-thumbs');
+
     let currentDetailProd = null;
+    let currentGalleryImages = [];
+    let currentGalleryCaptions = [];
+    let currentImgIdx = 0;
 
-    detailBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const prodId = btn.getAttribute('data-detail-id');
-        const prod = this.products.find(p => p.id === prodId);
-        if (prod && detailModal) {
-          currentDetailProd = prod;
-          this.mount.querySelector('#detail-modal-icon').textContent = prod.icon || '📦';
-          this.mount.querySelector('#detail-modal-name').textContent = prod.name;
-          this.mount.querySelector('#detail-modal-category').textContent = prod.categoryTitle || '3D Model';
-          const imgEl = this.mount.querySelector('#detail-modal-img');
-          if (imgEl) {
-            imgEl.src = prod.image || '';
-            imgEl.style.display = prod.image ? 'block' : 'none';
-          }
-          this.mount.querySelector('#detail-modal-desc').textContent = prod.description || prod.subtitle || '';
-          this.mount.querySelector('#detail-modal-dim').textContent = prod.dimensions || 'Standart';
-          this.mount.querySelector('#detail-modal-time').textContent = prod.printTime || '4-6 soat';
-          this.mount.querySelector('#detail-modal-diff').textContent = prod.difficulty || "O'rta";
-          this.mount.querySelector('#detail-modal-price').textContent = this.formatPrice(prod.priceUZS, prod.priceUSD);
+    const updateGalleryView = () => {
+      if (!currentGalleryImages.length || !mainImgEl) return;
+      mainImgEl.src = currentGalleryImages[currentImgIdx];
+      if (imgBadgeEl) {
+        imgBadgeEl.textContent = `${currentImgIdx + 1} / ${currentGalleryImages.length}`;
+      }
+      if (imgCaptionEl) {
+        imgCaptionEl.textContent = currentGalleryCaptions[currentImgIdx] || `Rasm ${currentImgIdx + 1}`;
+      }
+      if (thumbsContainer) {
+        const thumbs = thumbsContainer.querySelectorAll('.detail-thumb');
+        thumbs.forEach((th, i) => {
+          if (i === currentImgIdx) th.classList.add('active');
+          else th.classList.remove('active');
+        });
+      }
+    };
 
-          const specsEl = this.mount.querySelector('#detail-modal-specs');
-          if (specsEl) {
-            specsEl.innerHTML = (prod.specs || []).map(s => `<li>• ${s}</li>`).join('');
-          }
-          const matEl = this.mount.querySelector('#detail-modal-materials');
-          if (matEl) {
-            matEl.innerHTML = (prod.materials || ['PLA+', 'PETG']).map(m => `<span class="material-chip">${m}</span>`).join('');
-          }
-          const useEl = this.mount.querySelector('#detail-modal-usecases');
-          if (useEl) {
-            useEl.innerHTML = (prod.useCases || ["Sovg'a", 'Dekor']).map(u => `<span class="material-chip usecase-chip">${u}</span>`).join('');
-          }
-          detailModal.style.display = 'flex';
+    const openProductDetail = (prodId) => {
+      const prod = this.products.find(p => p.id === prodId);
+      if (prod && detailModal) {
+        currentDetailProd = prod;
+        currentGalleryImages = prod.images && prod.images.length > 0 ? prod.images : [prod.image];
+        currentGalleryCaptions = prod.imageCaptions || [
+          "🖨️ 3D Chop etilgan asosiy namuna",
+          "📐 O‘lchami va bo‘g‘inlari (Yaqindan ko‘rinishi)",
+          "⚙️ Ishlatish / interyer / rang varianti"
+        ];
+        currentImgIdx = 0;
+
+        this.mount.querySelector('#detail-modal-icon').textContent = prod.icon || '📦';
+        this.mount.querySelector('#detail-modal-name').textContent = prod.name;
+        this.mount.querySelector('#detail-modal-category').textContent = prod.categoryTitle || '3D Model';
+        this.mount.querySelector('#detail-modal-desc').textContent = prod.description || prod.subtitle || '';
+        this.mount.querySelector('#detail-modal-dim').textContent = prod.dimensions || 'Standart';
+        this.mount.querySelector('#detail-modal-time').textContent = prod.printTime || '4-6 soat';
+        this.mount.querySelector('#detail-modal-diff').textContent = prod.difficulty || "O'rta";
+        this.mount.querySelector('#detail-modal-price').textContent = this.formatPrice(prod.priceUZS, prod.priceUSD);
+
+        const specsEl = this.mount.querySelector('#detail-modal-specs');
+        if (specsEl) {
+          specsEl.innerHTML = (prod.specs || []).map(s => `<li>• ${s}</li>`).join('');
         }
+        const matEl = this.mount.querySelector('#detail-modal-materials');
+        if (matEl) {
+          matEl.innerHTML = (prod.materials || ['PLA+', 'PETG']).map(m => `<span class="material-chip">${m}</span>`).join('');
+        }
+        const useEl = this.mount.querySelector('#detail-modal-usecases');
+        if (useEl) {
+          useEl.innerHTML = (prod.useCases || ["Sovg'a", 'Dekor']).map(u => `<span class="material-chip usecase-chip">${u}</span>`).join('');
+        }
+
+        // Render thumbnails
+        if (thumbsContainer) {
+          thumbsContainer.innerHTML = currentGalleryImages.map((imgSrc, idx) => `
+            <div class="detail-thumb ${idx === 0 ? 'active' : ''}" data-thumb-idx="${idx}">
+              <img src="${imgSrc}" alt="Thumbnail ${idx + 1}" />
+            </div>
+          `).join('');
+
+          thumbsContainer.querySelectorAll('.detail-thumb').forEach(th => {
+            th.addEventListener('click', () => {
+              currentImgIdx = parseInt(th.getAttribute('data-thumb-idx'), 10) || 0;
+              updateGalleryView();
+            });
+          });
+        }
+
+        updateGalleryView();
+        detailModal.style.display = 'flex';
+      }
+    };
+
+    // Trigger on "Batafsil" button and on product image click
+    this.mount.querySelectorAll('[data-detail-id]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openProductDetail(btn.getAttribute('data-detail-id'));
       });
     });
+
+    this.mount.querySelectorAll('[data-detail-trigger]').forEach(box => {
+      box.addEventListener('click', () => {
+        openProductDetail(box.getAttribute('data-detail-trigger'));
+      });
+    });
+
+    if (btnGalleryPrev) {
+      btnGalleryPrev.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentImgIdx = (currentImgIdx - 1 + currentGalleryImages.length) % currentGalleryImages.length;
+        updateGalleryView();
+      });
+    }
+
+    if (btnGalleryNext) {
+      btnGalleryNext.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentImgIdx = (currentImgIdx + 1) % currentGalleryImages.length;
+        updateGalleryView();
+      });
+    }
 
     if (btnCloseDetail && detailModal) {
       btnCloseDetail.addEventListener('click', () => {
